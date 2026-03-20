@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intelligent Disaster Evacuation Router</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container-fluid py-4">
+        <header class="mb-5 text-center fade-in position-relative">
+            <h1 class="glow-text">Disaster Evacuation Optimizer <span class="badge-neon bg-info">v2.0 PRO</span></h1>
+            <p class="text-mid">Real-time Graph Optimization & Crowd Simulation Engine</p>
+            <div class="position-absolute top-0 end-0">
+                <button id="themeToggle" class="btn btn-outline-info rounded-circle p-2" title="Toggle Light/Dark Mode">
+                    <span id="themeIcon">🌙</span>
+                </button>
+            </div>
+        </header>
+
+        <div class="row">
+            <!-- Simulation Controls -->
+            <div class="col-lg-3">
+                <div class="glass-panel accent-panel">
+                    <h3>Active Region</h3>
+                    <select id="regionSelect" class="form-select bg-dark text-white border-primary mb-3">
+                        <option value="chennai">Chennai (India)</option>
+                        <option value="sendai">Sendai (Japan)</option>
+                    </select>
+                    <hr class="text-secondary opacity-25">
+                    <h3>Historical Flashback</h3>
+
+                    <p class="text-muted smallest">Select a real-world event to analyze its challenges.</p>
+                    <select id="historicalSelect" class="form-select bg-dark text-white border-info mb-3">
+                        <option value="">-- Choose Historical Event --</option>
+                        <option value="2004_tsunami">2004 Indian Ocean Tsunami</option>
+                        <option value="2005_katrina">2005 Hurricane Katrina</option>
+                        <option value="2023_turkey_eq">2023 Turkey-Syria Earthquake</option>
+                    </select>
+                    <div id="intelPanel" class="d-none">
+                        <div class="intel-title" id="intelTitle"></div>
+                        <div class="intel-brief" id="intelBrief"></div>
+                    </div>
+                </div>
+
+                <div class="glass-panel">
+
+                    <h3>Disaster Simulation</h3>
+                    <div class="mb-3">
+                        <label class="form-label">Disaster Type</label>
+                        <select id="disasterType" class="form-select bg-dark text-white border-secondary">
+                            <option value="flood">Flood</option>
+                            <option value="earthquake">Earthquake</option>
+                            <option value="fire">Fire</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label">Intensity & Spread Speed</label>
+                        <input type="range" id="intensity" class="form-range" min="0" max="1" step="0.1" value="0.5">
+                    </div>
+                    
+                    <div class="d-grid gap-2">
+                        <button id="simulateBtn" class="btn btn-premium">Trigger Catastrophe</button>
+                        <button id="spreadBtn" class="btn btn-outline-danger btn-sm">Toggle Spread Map</button>
+                    </div>
+
+                    <hr class="text-secondary my-4">
+                    <h3><span class="dot"></span> Intelligence Tools</h3>
+                    <div class="d-grid gap-2 mb-3">
+                        <button id="heatToggle" class="btn btn-dark btn-sm border-secondary">🔥 Risk Heatmap</button>
+                        <button id="crowdToggle" class="btn btn-dark btn-sm border-secondary">👥 Crowd Simulation</button>
+                        <button id="safeZoneBtn" class="btn btn-dark btn-sm border-secondary">🛡️ Safe Zone Detection</button>
+                    </div>
+
+                    <hr class="text-secondary my-4">
+                    <h3><span class="dot" style="background: #00f2ff;"></span> Tactical Commander</h3>
+                    <div class="d-flex gap-2 mb-3">
+                        <button id="deployHeli" class="btn btn-dark btn-sm border-info flex-grow-1">🚁 Air Rescue</button>
+                        <button id="deployMed" class="btn btn-dark btn-sm border-info flex-grow-1">🚑 Medical Hub</button>
+                    </div>
+                    <p class="text-low small">Click an asset then click map to deploy.</p>
+                    <h3>Algorithm Control</h3>
+                    <div class="mb-3">
+                        <label class="form-label d-flex justify-content-between">
+                            Selected Algorithm
+                            <span id="wasmStatus" class="badge bg-secondary">System JS</span>
+                        </label>
+                        <select id="algoSelect" class="form-select bg-dark text-white border-secondary">
+                            <option value="bfs">BFS (Nearest Shelter)</option>
+                            <option value="dijkstra_dynamic">Dynamic Dijkstra (Optimized)</option>
+                            <option value="a_star">A* (Heuristic Search)</option>
+                            <option value="aco">ACE Swarm (Emergent Paths)</option>
+                            <option value="bellman_ford">Bellman-Ford (Risk Updates)</option>
+                            <option value="floyd_warshall">Floyd-Warshall (All Pairs)</option>
+                            <option value="kruskal">Kruskal (Connectivity)</option>
+                            <option value="max_flow">Max Flow (Network Capacity)</option>
+                        </select>
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input" type="checkbox" id="wasmToggle">
+                        <label class="form-check-label text-info" for="wasmToggle">Enable Hardware Acceleration (WASM)</label>
+                    </div>
+                    <button id="runAlgoBtn" class="btn btn-premium w-100">Run Optimization</button>
+                </div>
+
+                <div class="glass-panel">
+                    <h3>Real-time Stats</h3>
+                    <div id="statsPanel" class="row">
+                        <div class="col-6 stats-card">
+                            <div class="stats-value" id="statNodes">0</div>
+                            <div class="stats-label">Nodes</div>
+                        </div>
+                        <div class="col-6 stats-card">
+                            <div class="stats-value text-danger" id="statBlocked">0</div>
+                            <div class="stats-label">Blocked</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Map View -->
+            <div class="col-lg-6">
+                <div id="map"></div>
+                <div class="glass-panel mt-4">
+                    <h3>Analysis Dashboard</h3>
+                    <canvas id="performanceChart" height="150"></canvas>
+                </div>
+            </div>
+
+            <!-- Results & Comparison -->
+            <div class="col-lg-3">
+                <div class="glass-panel">
+                    <h3>Decision Logs</h3>
+                    <div id="resultsContent" class="text-mid small" style="max-height: 250px; overflow-y: auto;">
+                        System initialized. Awaiting parameters...
+                    </div>
+                </div>
+
+                <div class="glass-panel">
+                    <h3>Evacuation Path</h3>
+                    <div id="pathBox" class="path-box text-mid small">
+                        <div class="text-center py-4">No active route...</div>
+                    </div>
+                </div>
+                
+                <div class="glass-panel">
+                    <h3>Priority Scheduling</h3>
+                    <div class="list-group list-group-flush bg-transparent">
+                        <div class="list-group-item bg-transparent text-mid border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            Hospital Patients <span class="badge bg-danger">Critical</span>
+                        </div>
+                        <div class="list-group-item bg-transparent text-mid border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            Elderly/Children <span class="badge bg-warning">High</span>
+                        </div>
+                        <div class="list-group-item bg-transparent text-mid border-secondary border-opacity-25 d-flex justify-content-between align-items-center">
+                            General Public <span class="badge bg-secondary">Normal</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-panel">
+                    <h3>Dynamic Efficiency</h3>
+                    <canvas id="efficiencyChart" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

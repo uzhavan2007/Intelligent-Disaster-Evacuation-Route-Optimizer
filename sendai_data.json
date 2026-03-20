@@ -1,0 +1,644 @@
+{
+    "nodes": [
+        {
+            "id": "SENDAI_AIRPORT",
+            "type": "intersection",
+            "population": 300,
+            "pos": [
+                38.1397,
+                140.9272
+            ]
+        },
+        {
+            "id": "ARAHAMA_TOWER",
+            "type": "shelter",
+            "population": 0,
+            "pos": [
+                38.2185,
+                140.9786
+            ]
+        },
+        {
+            "id": "SENDAI_HOSP",
+            "type": "hospital",
+            "population": 0,
+            "pos": [
+                38.2575,
+                140.8926
+            ]
+        },
+        {
+            "id": "SENDAI_N1",
+            "type": "intersection",
+            "population": 376,
+            "pos": [
+                38.22353228638031,
+                140.9193727600198
+            ]
+        },
+        {
+            "id": "SENDAI_N2",
+            "type": "intersection",
+            "population": 268,
+            "pos": [
+                38.284704116445205,
+                140.88708362803288
+            ]
+        },
+        {
+            "id": "SENDAI_N3",
+            "type": "intersection",
+            "population": 378,
+            "pos": [
+                38.276295551788344,
+                140.8417950714094
+            ]
+        },
+        {
+            "id": "SENDAI_N4",
+            "type": "intersection",
+            "population": 238,
+            "pos": [
+                38.283155987892485,
+                140.83357148755994
+            ]
+        },
+        {
+            "id": "SENDAI_N5",
+            "type": "intersection",
+            "population": 425,
+            "pos": [
+                38.27521951116415,
+                140.857972870924
+            ]
+        },
+        {
+            "id": "SENDAI_N6",
+            "type": "intersection",
+            "population": 318,
+            "pos": [
+                38.250208211089145,
+                140.8636493082334
+            ]
+        },
+        {
+            "id": "SENDAI_N7",
+            "type": "intersection",
+            "population": 355,
+            "pos": [
+                38.30387650887737,
+                140.8328429746569
+            ]
+        },
+        {
+            "id": "SENDAI_N8",
+            "type": "intersection",
+            "population": 452,
+            "pos": [
+                38.23400455425773,
+                140.90551331911212
+            ]
+        },
+        {
+            "id": "SENDAI_N9",
+            "type": "intersection",
+            "population": 190,
+            "pos": [
+                38.275592965132645,
+                140.87927236353352
+            ]
+        },
+        {
+            "id": "SENDAI_N10",
+            "type": "intersection",
+            "population": 288,
+            "pos": [
+                38.26567744015651,
+                140.86515944688975
+            ]
+        },
+        {
+            "id": "SENDAI_N11",
+            "type": "intersection",
+            "population": 297,
+            "pos": [
+                38.317241793128126,
+                140.8972598248821
+            ]
+        },
+        {
+            "id": "SENDAI_N12",
+            "type": "intersection",
+            "population": 204,
+            "pos": [
+                38.27507524826602,
+                140.8864443742581
+            ]
+        },
+        {
+            "id": "SENDAI_N13",
+            "type": "intersection",
+            "population": 399,
+            "pos": [
+                38.27512844459827,
+                140.8479638335414
+            ]
+        },
+        {
+            "id": "SENDAI_N14",
+            "type": "intersection",
+            "population": 225,
+            "pos": [
+                38.308818034257655,
+                140.8591739530716
+            ]
+        }
+    ],
+    "edges": [
+        {
+            "u": "SENDAI_AIRPORT",
+            "v": "SENDAI_HOSP",
+            "distance": 13.63,
+            "capacity": 124,
+            "risk": 0.36,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_HOSP",
+            "v": "SENDAI_AIRPORT",
+            "distance": 13.63,
+            "capacity": 69,
+            "risk": 0.25,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_AIRPORT",
+            "v": "SENDAI_N11",
+            "distance": 19.99,
+            "capacity": 75,
+            "risk": 0.14,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N11",
+            "v": "SENDAI_AIRPORT",
+            "distance": 19.99,
+            "capacity": 96,
+            "risk": 0.19,
+            "blocked": false
+        },
+        {
+            "u": "ARAHAMA_TOWER",
+            "v": "SENDAI_N11",
+            "distance": 14.2,
+            "capacity": 190,
+            "risk": 0.22,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N11",
+            "v": "ARAHAMA_TOWER",
+            "distance": 14.2,
+            "capacity": 156,
+            "risk": 0.34,
+            "blocked": false
+        },
+        {
+            "u": "ARAHAMA_TOWER",
+            "v": "SENDAI_N5",
+            "distance": 14.8,
+            "capacity": 165,
+            "risk": 0.19,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N5",
+            "v": "ARAHAMA_TOWER",
+            "distance": 14.8,
+            "capacity": 84,
+            "risk": 0.1,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_HOSP",
+            "v": "SENDAI_N12",
+            "distance": 2.07,
+            "capacity": 92,
+            "risk": 0.13,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N12",
+            "v": "SENDAI_HOSP",
+            "distance": 2.07,
+            "capacity": 118,
+            "risk": 0.11,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_HOSP",
+            "v": "SENDAI_N5",
+            "distance": 4.32,
+            "capacity": 114,
+            "risk": 0.2,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N5",
+            "v": "SENDAI_HOSP",
+            "distance": 4.32,
+            "capacity": 178,
+            "risk": 0.11,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N1",
+            "v": "SENDAI_N11",
+            "distance": 10.69,
+            "capacity": 130,
+            "risk": 0.24,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N11",
+            "v": "SENDAI_N1",
+            "distance": 10.69,
+            "capacity": 109,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N1",
+            "v": "SENDAI_N6",
+            "distance": 6.86,
+            "capacity": 170,
+            "risk": 0.23,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N6",
+            "v": "SENDAI_N1",
+            "distance": 6.86,
+            "capacity": 76,
+            "risk": 0.25,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N2",
+            "v": "SENDAI_N9",
+            "distance": 1.33,
+            "capacity": 134,
+            "risk": 0.35,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N9",
+            "v": "SENDAI_N2",
+            "distance": 1.33,
+            "capacity": 89,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N2",
+            "v": "SENDAI_N6",
+            "distance": 4.63,
+            "capacity": 74,
+            "risk": 0.11,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N6",
+            "v": "SENDAI_N2",
+            "distance": 4.63,
+            "capacity": 85,
+            "risk": 0.19,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N3",
+            "v": "SENDAI_N1",
+            "distance": 10.41,
+            "capacity": 131,
+            "risk": 0.13,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N1",
+            "v": "SENDAI_N3",
+            "distance": 10.41,
+            "capacity": 77,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N3",
+            "v": "SENDAI_N11",
+            "distance": 7.65,
+            "capacity": 118,
+            "risk": 0.26,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N11",
+            "v": "SENDAI_N3",
+            "distance": 7.65,
+            "capacity": 113,
+            "risk": 0.33,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N4",
+            "v": "SENDAI_N11",
+            "distance": 8.02,
+            "capacity": 142,
+            "risk": 0.25,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N11",
+            "v": "SENDAI_N4",
+            "distance": 8.02,
+            "capacity": 143,
+            "risk": 0.13,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N4",
+            "v": "SENDAI_AIRPORT",
+            "distance": 19.02,
+            "capacity": 193,
+            "risk": 0.31,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_AIRPORT",
+            "v": "SENDAI_N4",
+            "distance": 19.02,
+            "capacity": 123,
+            "risk": 0.15,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N5",
+            "v": "SENDAI_N1",
+            "distance": 8.91,
+            "capacity": 159,
+            "risk": 0.32,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N1",
+            "v": "SENDAI_N5",
+            "distance": 8.91,
+            "capacity": 75,
+            "risk": 0.2,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N5",
+            "v": "SENDAI_N3",
+            "distance": 1.8,
+            "capacity": 127,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N3",
+            "v": "SENDAI_N5",
+            "distance": 1.8,
+            "capacity": 141,
+            "risk": 0.34,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N6",
+            "v": "SENDAI_N3",
+            "distance": 3.78,
+            "capacity": 159,
+            "risk": 0.37,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N3",
+            "v": "SENDAI_N6",
+            "distance": 3.78,
+            "capacity": 86,
+            "risk": 0.16,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N7",
+            "v": "SENDAI_AIRPORT",
+            "distance": 21.02,
+            "capacity": 79,
+            "risk": 0.39,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_AIRPORT",
+            "v": "SENDAI_N7",
+            "distance": 21.02,
+            "capacity": 129,
+            "risk": 0.27,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N7",
+            "v": "SENDAI_N3",
+            "distance": 3.22,
+            "capacity": 167,
+            "risk": 0.36,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N3",
+            "v": "SENDAI_N7",
+            "distance": 3.22,
+            "capacity": 158,
+            "risk": 0.21,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N8",
+            "v": "ARAHAMA_TOWER",
+            "distance": 8.29,
+            "capacity": 89,
+            "risk": 0.39,
+            "blocked": false
+        },
+        {
+            "u": "ARAHAMA_TOWER",
+            "v": "SENDAI_N8",
+            "distance": 8.29,
+            "capacity": 169,
+            "risk": 0.3,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N8",
+            "v": "SENDAI_N10",
+            "distance": 5.69,
+            "capacity": 63,
+            "risk": 0.16,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N10",
+            "v": "SENDAI_N8",
+            "distance": 5.69,
+            "capacity": 191,
+            "risk": 0.11,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N9",
+            "v": "SENDAI_N1",
+            "distance": 7.29,
+            "capacity": 66,
+            "risk": 0.27,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N1",
+            "v": "SENDAI_N9",
+            "distance": 7.29,
+            "capacity": 137,
+            "risk": 0.17,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N9",
+            "v": "SENDAI_N13",
+            "distance": 3.48,
+            "capacity": 67,
+            "risk": 0.32,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N13",
+            "v": "SENDAI_N9",
+            "distance": 3.48,
+            "capacity": 170,
+            "risk": 0.16,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N10",
+            "v": "SENDAI_AIRPORT",
+            "distance": 15.59,
+            "capacity": 192,
+            "risk": 0.1,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_AIRPORT",
+            "v": "SENDAI_N10",
+            "distance": 15.59,
+            "capacity": 150,
+            "risk": 0.29,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N10",
+            "v": "SENDAI_N14",
+            "distance": 4.83,
+            "capacity": 53,
+            "risk": 0.15,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N14",
+            "v": "SENDAI_N10",
+            "distance": 4.83,
+            "capacity": 138,
+            "risk": 0.28,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N11",
+            "v": "SENDAI_N9",
+            "distance": 5.04,
+            "capacity": 92,
+            "risk": 0.37,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N9",
+            "v": "SENDAI_N11",
+            "distance": 5.04,
+            "capacity": 163,
+            "risk": 0.13,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N11",
+            "v": "SENDAI_N5",
+            "distance": 6.39,
+            "capacity": 61,
+            "risk": 0.1,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N5",
+            "v": "SENDAI_N11",
+            "distance": 6.39,
+            "capacity": 76,
+            "risk": 0.18,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N12",
+            "v": "SENDAI_N14",
+            "distance": 4.82,
+            "capacity": 78,
+            "risk": 0.3,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N14",
+            "v": "SENDAI_N12",
+            "distance": 4.82,
+            "capacity": 160,
+            "risk": 0.34,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N13",
+            "v": "SENDAI_N8",
+            "distance": 7.85,
+            "capacity": 145,
+            "risk": 0.31,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N8",
+            "v": "SENDAI_N13",
+            "distance": 7.85,
+            "capacity": 60,
+            "risk": 0.2,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N13",
+            "v": "SENDAI_N2",
+            "distance": 4.47,
+            "capacity": 60,
+            "risk": 0.23,
+            "blocked": false
+        },
+        {
+            "u": "SENDAI_N2",
+            "v": "SENDAI_N13",
+            "distance": 4.47,
+            "capacity": 190,
+            "risk": 0.17,
+            "blocked": false
+        }
+    ],
+    "region_name": "Sendai Coastal Zone (2011 Tsunami)",
+    "center": [
+        38.2682,
+        140.8694
+    ]
+}

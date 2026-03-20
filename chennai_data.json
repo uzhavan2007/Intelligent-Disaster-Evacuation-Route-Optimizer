@@ -1,0 +1,717 @@
+{
+    "nodes": [
+        {
+            "id": "CHENNAI_GCC",
+            "type": "intersection",
+            "population": 500,
+            "pos": [
+                13.0827,
+                80.2707
+            ]
+        },
+        {
+            "id": "ADYAR_SHELTER",
+            "type": "shelter",
+            "population": 0,
+            "pos": [
+                13.0067,
+                80.2206
+            ]
+        },
+        {
+            "id": "CHEMBAR_LAKE",
+            "type": "intersection",
+            "population": 200,
+            "pos": [
+                13.0064,
+                80.0531
+            ]
+        },
+        {
+            "id": "APOLLO_HOSP",
+            "type": "hospital",
+            "population": 0,
+            "pos": [
+                13.0601,
+                80.2541
+            ]
+        },
+        {
+            "id": "CHENNAI_N1",
+            "type": "intersection",
+            "population": 269,
+            "pos": [
+                13.033587063486092,
+                80.27494495957875
+            ]
+        },
+        {
+            "id": "CHENNAI_N2",
+            "type": "intersection",
+            "population": 371,
+            "pos": [
+                13.116909362777712,
+                80.26897587737004
+            ]
+        },
+        {
+            "id": "CHENNAI_N3",
+            "type": "intersection",
+            "population": 169,
+            "pos": [
+                13.091915645696368,
+                80.28575956107578
+            ]
+        },
+        {
+            "id": "CHENNAI_N4",
+            "type": "intersection",
+            "population": 102,
+            "pos": [
+                13.049057380592842,
+                80.29623402432112
+            ]
+        },
+        {
+            "id": "CHENNAI_N5",
+            "type": "intersection",
+            "population": 304,
+            "pos": [
+                13.042232854076916,
+                80.31814335891661
+            ]
+        },
+        {
+            "id": "CHENNAI_N6",
+            "type": "intersection",
+            "population": 211,
+            "pos": [
+                13.049342614146052,
+                80.26462433508313
+            ]
+        },
+        {
+            "id": "CHENNAI_N7",
+            "type": "intersection",
+            "population": 115,
+            "pos": [
+                13.034776380230895,
+                80.29395306822973
+            ]
+        },
+        {
+            "id": "CHENNAI_N8",
+            "type": "intersection",
+            "population": 373,
+            "pos": [
+                13.10757033334213,
+                80.28154578375921
+            ]
+        },
+        {
+            "id": "CHENNAI_N9",
+            "type": "intersection",
+            "population": 378,
+            "pos": [
+                13.11320360940549,
+                80.234359172885
+            ]
+        },
+        {
+            "id": "CHENNAI_N10",
+            "type": "intersection",
+            "population": 143,
+            "pos": [
+                13.112371036650837,
+                80.29921822800152
+            ]
+        },
+        {
+            "id": "CHENNAI_N11",
+            "type": "intersection",
+            "population": 229,
+            "pos": [
+                13.053577133638221,
+                80.3194435279948
+            ]
+        },
+        {
+            "id": "CHENNAI_N12",
+            "type": "intersection",
+            "population": 363,
+            "pos": [
+                13.078136068573452,
+                80.30951177691749
+            ]
+        },
+        {
+            "id": "CHENNAI_N13",
+            "type": "intersection",
+            "population": 364,
+            "pos": [
+                13.12041754536457,
+                80.22479824393616
+            ]
+        },
+        {
+            "id": "CHENNAI_N14",
+            "type": "intersection",
+            "population": 300,
+            "pos": [
+                13.05441510127683,
+                80.30787013517147
+            ]
+        }
+    ],
+    "edges": [
+        {
+            "u": "CHENNAI_GCC",
+            "v": "CHENNAI_N12",
+            "distance": 4.34,
+            "capacity": 189,
+            "risk": 0.28,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N12",
+            "v": "CHENNAI_GCC",
+            "distance": 4.34,
+            "capacity": 125,
+            "risk": 0.22,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_GCC",
+            "v": "CHENNAI_N8",
+            "distance": 3.01,
+            "capacity": 169,
+            "risk": 0.12,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N8",
+            "v": "CHENNAI_GCC",
+            "distance": 3.01,
+            "capacity": 174,
+            "risk": 0.31,
+            "blocked": false
+        },
+        {
+            "u": "ADYAR_SHELTER",
+            "v": "CHENNAI_GCC",
+            "distance": 10.1,
+            "capacity": 72,
+            "risk": 0.26,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_GCC",
+            "v": "ADYAR_SHELTER",
+            "distance": 10.1,
+            "capacity": 138,
+            "risk": 0.37,
+            "blocked": false
+        },
+        {
+            "u": "ADYAR_SHELTER",
+            "v": "CHENNAI_N6",
+            "distance": 6.8,
+            "capacity": 74,
+            "risk": 0.35,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N6",
+            "v": "ADYAR_SHELTER",
+            "distance": 6.8,
+            "capacity": 128,
+            "risk": 0.1,
+            "blocked": false
+        },
+        {
+            "u": "CHEMBAR_LAKE",
+            "v": "CHENNAI_N8",
+            "distance": 27.73,
+            "capacity": 168,
+            "risk": 0.29,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N8",
+            "v": "CHEMBAR_LAKE",
+            "distance": 27.73,
+            "capacity": 90,
+            "risk": 0.14,
+            "blocked": false
+        },
+        {
+            "u": "CHEMBAR_LAKE",
+            "v": "CHENNAI_N7",
+            "distance": 26.92,
+            "capacity": 168,
+            "risk": 0.21,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N7",
+            "v": "CHEMBAR_LAKE",
+            "distance": 26.92,
+            "capacity": 142,
+            "risk": 0.32,
+            "blocked": false
+        },
+        {
+            "u": "APOLLO_HOSP",
+            "v": "CHENNAI_N10",
+            "distance": 7.66,
+            "capacity": 164,
+            "risk": 0.35,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N10",
+            "v": "APOLLO_HOSP",
+            "distance": 7.66,
+            "capacity": 64,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "APOLLO_HOSP",
+            "v": "CHENNAI_N8",
+            "distance": 6.09,
+            "capacity": 134,
+            "risk": 0.2,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N8",
+            "v": "APOLLO_HOSP",
+            "distance": 6.09,
+            "capacity": 194,
+            "risk": 0.15,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N1",
+            "v": "CHENNAI_N2",
+            "distance": 9.27,
+            "capacity": 74,
+            "risk": 0.32,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N2",
+            "v": "CHENNAI_N1",
+            "distance": 9.27,
+            "capacity": 99,
+            "risk": 0.11,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N1",
+            "v": "CHENNAI_N13",
+            "distance": 11.13,
+            "capacity": 190,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N13",
+            "v": "CHENNAI_N1",
+            "distance": 11.13,
+            "capacity": 107,
+            "risk": 0.37,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N2",
+            "v": "CHENNAI_N5",
+            "distance": 9.92,
+            "capacity": 85,
+            "risk": 0.34,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N5",
+            "v": "CHENNAI_N2",
+            "distance": 9.92,
+            "capacity": 144,
+            "risk": 0.28,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N2",
+            "v": "CHENNAI_N10",
+            "distance": 3.39,
+            "capacity": 133,
+            "risk": 0.33,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N10",
+            "v": "CHENNAI_N2",
+            "distance": 3.39,
+            "capacity": 149,
+            "risk": 0.14,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N3",
+            "v": "APOLLO_HOSP",
+            "distance": 4.98,
+            "capacity": 172,
+            "risk": 0.12,
+            "blocked": false
+        },
+        {
+            "u": "APOLLO_HOSP",
+            "v": "CHENNAI_N3",
+            "distance": 4.98,
+            "capacity": 50,
+            "risk": 0.15,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N3",
+            "v": "CHEMBAR_LAKE",
+            "distance": 27.51,
+            "capacity": 150,
+            "risk": 0.27,
+            "blocked": false
+        },
+        {
+            "u": "CHEMBAR_LAKE",
+            "v": "CHENNAI_N3",
+            "distance": 27.51,
+            "capacity": 161,
+            "risk": 0.34,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N4",
+            "v": "CHENNAI_N1",
+            "distance": 2.92,
+            "capacity": 163,
+            "risk": 0.39,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N1",
+            "v": "CHENNAI_N4",
+            "distance": 2.92,
+            "capacity": 99,
+            "risk": 0.25,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N4",
+            "v": "CHENNAI_N8",
+            "distance": 6.7,
+            "capacity": 130,
+            "risk": 0.31,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N8",
+            "v": "CHENNAI_N4",
+            "distance": 6.7,
+            "capacity": 63,
+            "risk": 0.14,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N5",
+            "v": "CHENNAI_N10",
+            "distance": 8.06,
+            "capacity": 156,
+            "risk": 0.36,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N10",
+            "v": "CHENNAI_N5",
+            "distance": 8.06,
+            "capacity": 125,
+            "risk": 0.15,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N5",
+            "v": "CHENNAI_N8",
+            "distance": 8.31,
+            "capacity": 198,
+            "risk": 0.29,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N8",
+            "v": "CHENNAI_N5",
+            "distance": 8.31,
+            "capacity": 199,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N6",
+            "v": "CHENNAI_N4",
+            "distance": 3.51,
+            "capacity": 141,
+            "risk": 0.11,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N4",
+            "v": "CHENNAI_N6",
+            "distance": 3.51,
+            "capacity": 80,
+            "risk": 0.27,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N6",
+            "v": "CHEMBAR_LAKE",
+            "distance": 23.96,
+            "capacity": 174,
+            "risk": 0.34,
+            "blocked": false
+        },
+        {
+            "u": "CHEMBAR_LAKE",
+            "v": "CHENNAI_N6",
+            "distance": 23.96,
+            "capacity": 138,
+            "risk": 0.21,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N7",
+            "v": "CHENNAI_GCC",
+            "distance": 5.91,
+            "capacity": 106,
+            "risk": 0.34,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_GCC",
+            "v": "CHENNAI_N7",
+            "distance": 5.91,
+            "capacity": 69,
+            "risk": 0.21,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N7",
+            "v": "CHENNAI_N1",
+            "distance": 2.11,
+            "capacity": 154,
+            "risk": 0.22,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N1",
+            "v": "CHENNAI_N7",
+            "distance": 2.11,
+            "capacity": 124,
+            "risk": 0.36,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N8",
+            "v": "CHENNAI_N1",
+            "distance": 8.24,
+            "capacity": 115,
+            "risk": 0.3,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N1",
+            "v": "CHENNAI_N8",
+            "distance": 8.24,
+            "capacity": 108,
+            "risk": 0.18,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N9",
+            "v": "CHEMBAR_LAKE",
+            "distance": 23.35,
+            "capacity": 82,
+            "risk": 0.19,
+            "blocked": false
+        },
+        {
+            "u": "CHEMBAR_LAKE",
+            "v": "CHENNAI_N9",
+            "distance": 23.35,
+            "capacity": 155,
+            "risk": 0.34,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N9",
+            "v": "CHENNAI_N11",
+            "distance": 11.53,
+            "capacity": 162,
+            "risk": 0.14,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N11",
+            "v": "CHENNAI_N9",
+            "distance": 11.53,
+            "capacity": 137,
+            "risk": 0.39,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N10",
+            "v": "CHENNAI_N12",
+            "distance": 3.97,
+            "capacity": 177,
+            "risk": 0.12,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N12",
+            "v": "CHENNAI_N10",
+            "distance": 3.97,
+            "capacity": 198,
+            "risk": 0.36,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N10",
+            "v": "CHENNAI_N4",
+            "distance": 7.04,
+            "capacity": 171,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N4",
+            "v": "CHENNAI_N10",
+            "distance": 7.04,
+            "capacity": 67,
+            "risk": 0.17,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N11",
+            "v": "CHENNAI_N6",
+            "distance": 6.1,
+            "capacity": 154,
+            "risk": 0.37,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N6",
+            "v": "CHENNAI_N11",
+            "distance": 6.1,
+            "capacity": 67,
+            "risk": 0.28,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N11",
+            "v": "ADYAR_SHELTER",
+            "distance": 12.14,
+            "capacity": 71,
+            "risk": 0.14,
+            "blocked": false
+        },
+        {
+            "u": "ADYAR_SHELTER",
+            "v": "CHENNAI_N11",
+            "distance": 12.14,
+            "capacity": 68,
+            "risk": 0.24,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N12",
+            "v": "CHENNAI_N3",
+            "distance": 3.05,
+            "capacity": 61,
+            "risk": 0.38,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N3",
+            "v": "CHENNAI_N12",
+            "distance": 3.05,
+            "capacity": 155,
+            "risk": 0.31,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N12",
+            "v": "CHENNAI_N9",
+            "distance": 9.21,
+            "capacity": 104,
+            "risk": 0.3,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N9",
+            "v": "CHENNAI_N12",
+            "distance": 9.21,
+            "capacity": 132,
+            "risk": 0.25,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N13",
+            "v": "ADYAR_SHELTER",
+            "distance": 12.63,
+            "capacity": 86,
+            "risk": 0.35,
+            "blocked": false
+        },
+        {
+            "u": "ADYAR_SHELTER",
+            "v": "CHENNAI_N13",
+            "distance": 12.63,
+            "capacity": 65,
+            "risk": 0.19,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N13",
+            "v": "CHENNAI_N10",
+            "distance": 8.31,
+            "capacity": 184,
+            "risk": 0.22,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N10",
+            "v": "CHENNAI_N13",
+            "distance": 8.31,
+            "capacity": 157,
+            "risk": 0.36,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N14",
+            "v": "CHENNAI_N8",
+            "distance": 6.58,
+            "capacity": 175,
+            "risk": 0.33,
+            "blocked": false
+        },
+        {
+            "u": "CHENNAI_N8",
+            "v": "CHENNAI_N14",
+            "distance": 6.58,
+            "capacity": 182,
+            "risk": 0.35,
+            "blocked": false
+        }
+    ],
+    "region_name": "Chennai Urban Core (2015 Flood)",
+    "center": [
+        13.0827,
+        80.2707
+    ]
+}
